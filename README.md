@@ -1,2 +1,3 @@
 # DT012
-Repository DT012
+
+Repository cấu trúc dữ liệu và bài toán theo nhóm DT012.

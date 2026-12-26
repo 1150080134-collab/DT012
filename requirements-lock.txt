@@ -1,0 +1,3 @@
+# Danh sách phụ thuộc đã khóa
+numpy
+pandas
